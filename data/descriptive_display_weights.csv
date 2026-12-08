@@ -1,0 +1,40 @@
+Figure,Study ID,Study label,Outcome,Effect,CI low,CI high,CI level,Descriptive precision weight (%),Method
+4A,CHO2026,Cho 2026,Myocardial infarction,1.41,0.54,3.7,95%,0.1074529331356886,Normalized inverse-variance precision within displayed figure; descriptive only
+4A,YAMAMOTO2023,Yamamoto 2023,Myocardial infarction,1.91,1.48,2.47,95%,1.517134581823048,Normalized inverse-variance precision within displayed figure; descriptive only
+4A,GIACOBBE2024,Giacobbe 2024,One-year myocardial infarction,0.8825369208,0.6255531568,1.2450922965,95%,0.8399839621970289,Normalized inverse-variance precision within displayed figure; descriptive only
+4A,MAZHAR2022,Mazhar 2022,Myocardial infarction,3.11,2.16,4.48,95%,0.7478154250359969,Normalized inverse-variance precision within displayed figure; descriptive only
+4A,GIRAL2019,Giral 2019,Coronary event,1.46,1.21,1.75,95%,2.922945323694619,Normalized inverse-variance precision within displayed figure; descriptive only
+4A,DEVERA2011,De Vera 2011,Fatal or nonfatal acute myocardial infarction,1.67,1.24,2.25,95%,1.121073803115173,Normalized inverse-variance precision within displayed figure; descriptive only
+4A,NIELSEN2016,Nielsen & Nordestgaard 2016,Myocardial infarction,1.26,1.21,1.3,95%,77.32014169856602,Normalized inverse-variance precision within displayed figure; descriptive only
+4A,SIMPSON2017,Simpson 2017,ACS hospitalization or death,1.27,1.16,1.39,95%,12.16364102774942,Normalized inverse-variance precision within displayed figure; descriptive only
+4A,LEE2017,Lee 2017,Myocardial infarction,0.96,0.68,1.35,95%,0.8462708949654112,Normalized inverse-variance precision within displayed figure; descriptive only
+4A,KIM2015,Kim 2015,Nonfatal myocardial infarction,1.44,0.85,2.43,95%,0.3606988957818422,Normalized inverse-variance precision within displayed figure; descriptive only
+4A,JEONG2020,Jeong 2020,Myocardial infarction,2.11,1.39,3.2,95%,0.5723871246012912,Normalized inverse-variance precision within displayed figure; descriptive only
+4A,JEONG2020,Jeong 2020,Coronary revascularization,2.43,1.81,3.26,95%,1.149520756635148,Normalized inverse-variance precision within displayed figure; descriptive only
+4A,SAITO2002,Saito 2002,Fatal or nonfatal myocardial infarction,2.3796761586,0.736420085,7.6897123467,95%,0.07232137150264065,Normalized inverse-variance precision within displayed figure; descriptive only
+4A,HEESCHEN2002,Heeschen 2002,Nonfatal myocardial infarction,3.2004550051,1.7212118816,5.9509885731,95%,0.2586122011966727,Normalized inverse-variance precision within displayed figure; descriptive only
+4B,CHO2026,Cho 2026,Stroke,0.99,0.68,1.45,95%,2.129859495395406,Normalized inverse-variance precision within displayed figure; descriptive only
+4B,GIACOBBE2024,Giacobbe 2024,One-year ischemic stroke,1.745428328,0.9081523339,3.3546354883,95%,0.7152524943911277,Normalized inverse-variance precision within displayed figure; descriptive only
+4B,MAZHAR2022,Mazhar 2022,Ischemic stroke,2.31,1.53,3.5,95%,1.783491446017513,Normalized inverse-variance precision within displayed figure; descriptive only
+4B,REA2021,Rea 2021,Cerebrovascular admission,1.15,0.95,1.38,95%,8.760066204844993,Normalized inverse-variance precision within displayed figure; descriptive only
+4B,GIRAL2019,Giral 2019,Cerebrovascular event,1.26,1.05,1.51,95%,9.251766177848046,Normalized inverse-variance precision within displayed figure; descriptive only
+4B,THOMPSON2021-COMB,Thompson 2021,Ischemic stroke/TIA — combined primary/secondary prevention strata,1.34,1.22,1.46,95%,37.86684512174138,Normalized inverse-variance precision within displayed figure; descriptive only
+4B,LEE2017,Lee 2017,Ischemic stroke,1.45,1.3,1.61,95%,26.69946998747662,Normalized inverse-variance precision within displayed figure; descriptive only
+4B,LEE2017-ICH,Lee 2017,Intracerebral hemorrhage,1.19,0.86,1.64,95%,2.930783889786773,Normalized inverse-variance precision within displayed figure; descriptive only
+4B,KIM2015,Kim 2015,Stroke,0.67,0.34,1.31,95%,0.6712483335237859,Normalized inverse-variance precision within displayed figure; descriptive only
+4B,CHUNG2018,Chung 2018,Acute ischemic stroke — 3 years,0.7692307692,0.5235602094,1.1363636364,95%,2.03361937436957,Normalized inverse-variance precision within displayed figure; descriptive only
+4B,CHUNG2018-ICH,Chung 2018,Intracerebral hemorrhage — 3 years,1.2345679012,0.8403361345,1.8181818182,95%,2.050233810527417,Normalized inverse-variance precision within displayed figure; descriptive only
+4B,JEONG2020,Jeong 2020,Stroke,0.78,0.55,1.12,95%,2.41468477994449,Normalized inverse-variance precision within displayed figure; descriptive only
+4B,VITTURI2021,Vitturi 2021,Stroke recurrence,1.3,0.84,2.02,95%,1.586194303600873,Normalized inverse-variance precision within displayed figure; descriptive only
+4B,RISSELADA2009,Risselada 2009,Hospitalized subarachnoid hemorrhage,2.34,1.35,4.05,95%,1.011842989050973,Normalized inverse-variance precision within displayed figure; descriptive only
+4B,ALI2026,Ali 2026,Recurrent symptomatic CCM hemorrhage,6.17,1.02,37.04,95%,0.09464159148103568,Normalized inverse-variance precision within displayed figure; descriptive only
+4C,CHO2026,Cho 2026,Cardiovascular death,0.68,0.25,1.85,95%,0.1168187604946232,Normalized inverse-variance precision within displayed figure; descriptive only
+4C,YAMAMOTO2023,Yamamoto 2023,Cardiovascular death,2.39,2.02,2.83,95%,4.116172349640967,Normalized inverse-variance precision within displayed figure; descriptive only
+4C,GIACOBBE2024,Giacobbe 2024,One-year cardiovascular death,2.04,1.27,3.31,95%,0.5099720632467025,Normalized inverse-variance precision within displayed figure; descriptive only
+4C,STREJA2018,Streja 2018,Cardiovascular mortality,1.2195121951,1.0416666667,1.4492753623,95%,4.2909288717115,Normalized inverse-variance precision within displayed figure; descriptive only
+4C,KIM2015,Kim 2015,Cardiac mortality,4.01,2.34,7.13,95%,0.3769812415485487,Normalized inverse-variance precision within displayed figure; descriptive only
+4C,NIELSEN2016,Nielsen & Nordestgaard 2016,Cardiovascular mortality,1.18,1.14,1.23,95%,81.04924994967352,Normalized inverse-variance precision within displayed figure; descriptive only
+4C,DEVERA2012,De Vera 2012,Cardiovascular mortality,1.6,1.15,2.23,95%,1.067049958853675,Normalized inverse-variance precision within displayed figure; descriptive only
+4C,THOMPSON2021-COMB-CVD,Thompson 2021,Death from MI or stroke — combined primary/secondary prevention strata,1.53,1.34,1.75,95%,6.567010369330902,Normalized inverse-variance precision within displayed figure; descriptive only
+4C,SEAMAN2021,Seaman 2021,IHD/stroke-specific death,1.76,1.37,2.27,95%,1.835208915877598,Normalized inverse-variance precision within displayed figure; descriptive only
+4C,SCHOUTEN2007,Schouten 2007,Cardiovascular death,4.0714285714,1.1238676717,14.7495394963,95%,0.07060751962196168,Normalized inverse-variance precision within displayed figure; descriptive only

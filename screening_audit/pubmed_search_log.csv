@@ -1,0 +1,6 @@
+﻿Database,Search stream,Export filename,Search date,Records retrieved,Status / exact-query note
+PubMed,Main,pubmed-main Search.nbib,2026-07-25 00:00:00,5124,Completed; exact query should be copied from PubMed History.
+PubMed,Comparator-focused,pubmed- Comparator Search.nbib,2026-07-25 00:00:00,1880,Completed; exact query should be copied from PubMed History.
+PubMed,Broad sensitivity,pubmed- Broad sensitivity search.nbib,2026-07-25 00:00:00,4554,Completed; exact query should be copied from PubMed History.
+Embase,Planned comprehensive search,,,,Next database; run the translated strategy and export RIS or CSV with abstracts.
+,,,Total retrieved,11558,

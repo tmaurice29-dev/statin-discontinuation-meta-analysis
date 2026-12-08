@@ -1,0 +1,11 @@
+{
+  "title": "Study-Level Extracted Data and Analysis Results for Statin Discontinuation Across Clinical Contexts",
+  "resource_type": "dataset",
+  "version": "1.2-review-draft",
+  "creators_note": "Creator order and all coauthor permissions must be approved before publication.",
+  "license_note": "Choose data license after author approval; none asserted here.",
+  "description": "A data-release draft for a systematic review and meta-analysis with 47 included reports representing 46 study populations. Includes extracted study-level effect estimates, synthesis summaries, risk-of-bias ratings, GRADE assessments, figures and preliminary PubMed retrieval provenance. The PubMed verification workbook is a preliminary audit rather than completed final screening.",
+  "date_prepared": "2026-12-08",
+  "files_withheld": "The full PubMed verification workbook contains abstract text and has not been added to the public deposit. Publication PDFs, copyrighted texts and unverified historical R analysis code are omitted.",
+  "audit_status": "Creator list/license/figure concordance must be checked before publication; statistical models not rerun."
+}
